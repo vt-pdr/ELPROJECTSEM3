@@ -39,6 +39,7 @@ NX = 50
 XG = 0.5 * (1 - np.cos(np.linspace(0, np.pi, NX)))  # cosine-spaced x/c
 MAX_WORKERS = max(1, (os.cpu_count() or 4) - 2)
 TEST_CASES = 8
+STALL_MARGIN_DEG = 2.0  # stall rule (stated by the user, 07-11): keep angles up to alpha(CLmax) + 2 deg; None = keep all
 
 
 def cp_name(alpha: float) -> str:
@@ -168,6 +169,15 @@ def run_case(job):
     return rows_all, note, timed_out
 
 
+def stall_cut(rows, margin=STALL_MARGIN_DEG):
+    """Drop angles beyond alpha(CLmax) + margin. rows = [(alpha, cl, cd, cm, cp), ...] of ONE airfoil at ONE Re.
+    CLmax is the largest CL among the converged angles; if none is past it (stall not reached) nothing is dropped."""
+    if margin is None or not rows:
+        return rows
+    a_max = max(rows, key=lambda r: r[1])[0]
+    return [r for r in rows if r[0] <= a_max + margin + 1e-9]
+
+
 def fmt_time(seconds: float) -> str:
     seconds = int(seconds)
     h, rem = divmod(seconds, 3600)
@@ -203,13 +213,16 @@ def run_source(name, folder, ex, test_mode, reynolds, ncrit):
 
     print(f"[{name}] Stage 2/3: running XFOIL on {MAX_WORKERS} workers")
     rec = {k: [] for k in ("airfoil", "re", "ncrit", "alpha", "cl", "cd", "cm", "cp")}
-    failed, timeouts, samples, notes = 0, 0, 0, []
+    failed, timeouts, samples, notes, cut_rows = 0, 0, 0, [], 0
     t0 = last_draw = time.time()
     show_progress(name, 0, len(jobs), 0, 0, 0, t0, "starting...")
     for i, (job, (rows, note, timed_out)) in enumerate(
             zip(jobs, ex.map(run_case, jobs, chunksize=1)), 1):
         dat, re, _ = job
         timeouts += timed_out
+        kept = stall_cut(rows)
+        cut_rows += len(rows) - len(kept)
+        rows = kept
         if not rows:
             failed += 1
             if len(notes) < 3:
@@ -223,6 +236,7 @@ def run_source(name, folder, ex, test_mode, reynolds, ncrit):
                           f"{dat.stem[:20]} Re={re:g}")
             last_draw = time.time()
     print()
+    print(f"[{name}] stall rule (CLmax + {STALL_MARGIN_DEG} deg): {cut_rows} rows dropped, {samples} kept")
 
     print(f"[{name}] Stage 3/3: saving results")
     out_dir = TEST_OUT_DIR if test_mode else OUT_DIR

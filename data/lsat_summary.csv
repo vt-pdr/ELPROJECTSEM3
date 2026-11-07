@@ -1,0 +1,554 @@
+volume,airfoil,tag,comment,kind,n_points,n_re_runs,re_min,re_max,alpha_min,alpha_max,is_clean
+vol1,A18,,clean,drag,47,7,40000.0,305600.0,-5.35,11.1,True
+vol1,A18,,clean,lift,230,6,30500.0,303200.0,-5.82,19.25,True
+vol1,BE50,,clean,drag,41,4,60300.0,302700.0,-5.41,10.53,True
+vol1,BE50,,clean,lift,230,6,30600.0,303900.0,-5.43,19.56,True
+vol1,CH 10-48-13,,plain trip @ x/c = 40% (h/c = 0.2%; w/c = 0.9%),drag,9,2,199600.0,202500.0,-2.08,11.71,False
+vol1,CH 10-48-13,,plain trip @ x/c = 40% (h/c = 0.2%; w/c = 0.9%),lift,247,5,99400.0,201200.0,-4.26,28.28,False
+vol1,E374,B,clean,drag,86,6,61200.0,303300.0,-6.44,10.13,True
+vol1,E374,B,clean,lift,249,5,61300.0,305000.0,-6.78,20.13,True
+vol1,E387,A,clean,drag,55,5,61000.0,303000.0,-5.46,10.18,True
+vol1,E387,A,clean,lift,456,8,30100.0,304400.0,-7.57,17.76,True
+vol1,FX 63-137,B,clean,drag,73,4,100800.0,302300.0,-6.29,13.0,True
+vol1,FX 63-137,B,clean,lift,496,8,61500.0,303400.0,-8.38,24.47,True
+vol1,FX 74-CL5-140 MOD,,clean,drag,9,1,199400.0,199400.0,-1.8,10.48,True
+vol1,FX 74-CL5-140 MOD,,clean,lift,346,6,99300.0,302100.0,-6.24,26.63,True
+vol1,GEMINI,,clean,drag,39,3,101600.0,304100.0,-7.05,12.68,True
+vol1,GEMINI,,clean,lift,99,3,102200.0,305600.0,-7.07,18.64,True
+vol1,GM15,,clean,drag,41,7,38600.0,200500.0,-3.62,12.45,True
+vol1,GM15,,clean,lift,196,5,30600.0,201800.0,-3.94,21.36,True
+vol1,GM15,,reflexed (flap = -8.5 degs),drag,44,4,60700.0,302500.0,-1.99,13.77,False
+vol1,GM15,,reflexed (flap = -8.5 degs),lift,148,4,61100.0,304300.0,-3.64,20.91,False
+vol1,J5012,,clean,lift,388,4,40700.0,100300.0,-6.28,18.35,True
+vol1,K3311,,clean,drag,46,4,61100.0,302900.0,-5.79,11.68,True
+vol1,K3311,,clean,lift,132,4,61300.0,304600.0,-5.96,18.78,True
+vol1,M06-13-128,B,clean,drag,35,4,201000.0,304400.0,-3.87,12.53,True
+vol1,M06-13-128,B,clean,lift,341,6,61400.0,304200.0,-6.14,22.53,True
+vol1,MA409,,clean,drag,47,6,40700.0,305400.0,-6.09,10.34,True
+vol1,MA409,,clean,lift,230,6,30600.0,304000.0,-6.25,18.49,True
+vol1,MB253515,,clean,lift,485,5,20100.0,101400.0,-6.18,18.46,True
+vol1,MH45,,clean,drag,50,9,60900.0,306500.0,-6.2,12.36,True
+vol1,MH45,,clean,lift,132,4,61400.0,304900.0,-6.81,18.23,True
+vol1,NACA 0009,,clean,lift,388,4,40600.0,100700.0,-6.17,18.29,True
+vol1,NACA 6409,,clean,drag,25,3,61000.0,200600.0,-2.89,11.33,True
+vol1,NACA 6409,,clean,lift,99,3,61300.0,202400.0,-5.88,18.56,True
+vol1,NACA 64A010,,clean,drag,40,4,61600.0,304400.0,-6.29,7.91,True
+vol1,NACA 64A010,,clean,lift,745,9,22100.0,305400.0,-6.73,18.45,True
+vol1,R140,A,clean,drag,33,4,101600.0,304400.0,-5.77,9.62,True
+vol1,R140,A,clean,lift,99,3,102300.0,306000.0,-6.08,18.75,True
+vol1,RG15,B,clean,drag,65,5,61100.0,302700.0,-6.86,10.36,True
+vol1,RG15,B,clean,lift,181,5,61400.0,304700.0,-6.95,18.08,True
+vol1,S1210,,clean,drag,85,7,100400.0,300800.0,-5.1,12.31,True
+vol1,S1210,,clean,lift,452,8,61100.0,302500.0,-8.39,24.36,True
+vol1,S1223,,clean,drag,64,7,100600.0,299100.0,-3.29,16.38,True
+vol1,S1223,,clean,lift,490,8,61000.0,302200.0,-8.91,23.72,True
+vol1,S1223,,gurney flap (h/c = 1.04%),drag,3,1,199400.0,199400.0,-0.39,7.83,False
+vol1,S1223,,gurney flap (h/c = 1.04%),lift,27,1,201300.0,201300.0,-6.61,19.95,False
+vol1,S1223,,"upper surface vortex generator type ""A"" @ x/c = 17%",drag,6,1,200100.0,200100.0,-0.43,9.92,False
+vol1,S1223,,"upper surface vortex generator type ""A"" @ x/c = 17%",lift,455,7,59800.0,197200.0,-9.24,23.59,False
+vol1,S6062,,clean,drag,30,4,101300.0,303600.0,-6.86,8.7,True
+vol1,S6062,,clean,lift,99,3,101900.0,304000.0,-6.86,19.04,True
+vol1,S7012,B,clean,drag,59,5,61100.0,303000.0,-5.93,11.07,True
+vol1,S7012,B,clean,lift,164,5,61100.0,304700.0,-6.21,18.83,True
+vol1,S7055,,clean,drag,52,10,60600.0,305200.0,-4.63,11.91,True
+vol1,S7055,,clean,lift,165,5,61100.0,303800.0,-5.05,20.35,True
+vol1,S822,,clean,drag,69,18,100900.0,511400.0,-8.77,12.87,True
+vol1,S822,,clean,lift,132,4,102500.0,408700.0,-8.69,19.48,True
+vol1,S823,,clean,drag,59,17,102100.0,512500.0,-7.87,12.24,True
+vol1,S823,,clean,lift,148,4,102500.0,409200.0,-8.68,21.16,True
+vol1,SD6060,,clean,drag,85,5,61000.0,303500.0,-6.14,10.72,True
+vol1,SD6060,,clean,lift,245,5,61100.0,304900.0,-6.56,18.44,True
+vol1,SD7003,,clean,drag,44,5,61100.0,305500.0,-6.29,10.61,True
+vol1,SD7003,,clean,lift,132,4,61200.0,304600.0,-6.45,18.31,True
+vol1,SD7032,D,clean,drag,56,5,60300.0,301200.0,-4.07,13.19,True
+vol1,SD7032,D,clean,lift,165,5,61200.0,303700.0,-5.72,19.29,True
+vol1,SD7032,E,clean,drag,12,1,201400.0,201400.0,-4.38,12.5,True
+vol1,SD7032,E,clean,lift,33,1,203100.0,203100.0,-6.07,18.5,True
+vol1,SD7037,A,clean,drag,44,4,60900.0,302100.0,-4.69,10.89,True
+vol1,SD7037,A,clean,lift,132,4,61400.0,304200.0,-6.81,18.42,True
+vol1,SD7037,B,clean,drag,56,5,60500.0,302200.0,-5.87,11.3,True
+vol1,SD7037,B,clean,lift,165,5,61200.0,304400.0,-6.01,19.04,True
+vol1,SD8000,,clean,drag,46,4,60800.0,302100.0,-6.39,11.57,True
+vol1,SD8000,,clean,lift,132,4,61300.0,304300.0,-5.87,19.07,True
+vol1,SD8020,,"Zig-Zag trip type ""B"" @ x/c = 25% (h/c = 0.16%)",lift,582,6,30500.0,101400.0,-6.73,17.72,False
+vol1,SD8020,,"Zig-Zag trip type ""B"" @ x/c = 25% (h/c = 0.32%)",drag,20,2,61100.0,203000.0,-6.53,8.8,False
+vol1,SD8020,,"Zig-Zag trip type ""B"" @ x/c = 25% (h/c = 0.32%)",lift,398,5,40900.0,205000.0,-6.72,17.74,False
+vol1,SD8020,,clean,drag,43,4,61400.0,304800.0,-6.78,8.9,True
+vol1,SD8020,,clean,lift,648,8,30500.0,305600.0,-6.79,17.84,True
+vol1,WASP,,clean,drag,43,4,60700.0,302600.0,-4.31,11.27,True
+vol1,WASP,,clean,lift,132,4,61100.0,304100.0,-6.21,19.03,True
+vol2,CR-001,,clean,drag,44,4,59200.0,298800.0,-5.3,11.1,True
+vol2,CR-001,,clean,lift,196,4,60100.0,300700.0,-6.51,18.49,True
+vol2,DU 86-084/18,,clean,drag,44,4,59700.0,300500.0,-5.77,9.6,True
+vol2,DU 86-084/18,,clean,lift,196,4,60200.0,301600.0,-6.41,18.98,True
+vol2,Davis 3R,,multiple plain trips (h/c = 0.15%; w/c = 2.1%) @ x/c = 28.1%; 42.4%; 54.4%; 65.4%; 76.3%,drag,50,5,40100.0,297900.0,-3.12,13.29,False
+vol2,Davis 3R,,multiple plain trips (h/c = 0.15%; w/c = 2.1%) @ x/c = 28.1%; 42.4%; 54.4%; 65.4%; 76.3%,lift,245,5,39800.0,299200.0,-3.29,21.56,False
+vol2,E374,B,clean,drag,68,4,60100.0,300700.0,-6.44,10.11,True
+vol2,E374,B,clean,lift,196,4,60300.0,301900.0,-6.65,18.18,True
+vol2,E423,,clean,drag,46,5,60300.0,300800.0,-4.55,13.01,True
+vol2,E423,,clean,lift,196,4,60200.0,299500.0,-6.96,18.36,True
+vol2,LD-79,,clean,drag,40,4,59400.0,199200.0,-5.6,9.76,True
+vol2,LD-79,,clean,lift,196,4,59900.0,200500.0,-8.08,17.18,True
+vol2,M06-13-128,B,gurney flap (h/c = 1.0%),drag,11,1,299200.0,299200.0,-4.45,10.94,False
+vol2,M06-13-128,B,gurney flap (h/c = 1.0%),lift,102,2,200400.0,300400.0,-5.33,20.65,False
+vol2,M6,65%,clean,drag,44,4,60600.0,300500.0,-5.55,9.81,True
+vol2,M6,65%,clean,lift,196,4,60700.0,302200.0,-6.95,18.04,True
+vol2,M6,85%,clean,drag,44,4,60000.0,300300.0,-5.48,11.52,True
+vol2,M6,85%,clean,lift,196,4,60600.0,302100.0,-6.91,18.44,True
+vol2,MA409,,gurney flap (h/c = 0.4%),drag,44,4,59600.0,299200.0,-6.04,10.33,False
+vol2,MA409,,gurney flap (h/c = 0.4%),lift,196,4,60200.0,300600.0,-6.39,18.67,False
+vol2,MH32,,clean,drag,44,4,59500.0,298800.0,-4.26,11.58,True
+vol2,MH32,,clean,lift,196,4,60100.0,301100.0,-5.98,18.8,True
+vol2,NACA 2414,,clean,drag,44,4,60200.0,301000.0,-6.24,11.25,True
+vol2,NACA 2414,,clean,lift,196,4,60700.0,302500.0,-6.25,18.77,True
+vol2,NACA 2415,,clean,drag,44,4,59700.0,301100.0,-4.92,11.35,True
+vol2,NACA 2415,,clean,lift,196,4,60700.0,302500.0,-6.25,18.7,True
+vol2,RG15,C,covering over obechi: flap = 0 degs,drag,44,4,59900.0,300000.0,-6.57,8.86,False
+vol2,RG15,C,covering over obechi: flap = 0 degs,lift,196,4,60500.0,301500.0,-7.07,18.23,False
+vol2,RG15,C,covering over obechi: flap = 10 degs,drag,44,4,60100.0,298700.0,-8.56,7.89,False
+vol2,RG15,C,covering over obechi: flap = 10 degs,lift,196,4,60100.0,300100.0,-6.9,18.22,False
+vol2,RG15,C,covering over obechi: flap = 5 degs,drag,44,5,60300.0,299100.0,-6.53,8.82,False
+vol2,RG15,C,covering over obechi: flap = 5 degs,lift,196,4,60400.0,300500.0,-6.99,18.12,False
+vol2,RG15,C,obechi surface: flap = 0 degs,drag,44,4,59700.0,300300.0,-6.53,8.85,False
+vol2,RG15,C,obechi surface: flap = 0 degs,lift,196,4,60100.0,301400.0,-6.91,18.36,False
+vol2,S1223,,clean,lift,114,2,149500.0,198900.0,-5.85,23.88,True
+vol2,S1223,,gurney flap (h/c = 0.4%),lift,51,1,198800.0,198800.0,-5.91,20.12,False
+vol2,S1223 RTL,,clean,lift,305,5,100700.0,299700.0,-6.89,24.13,True
+vol2,S4083,A,clean,drag,44,5,60000.0,299000.0,-4.69,11.7,True
+vol2,S4083,A,clean,lift,196,4,60200.0,300900.0,-5.98,18.99,True
+vol2,S4083,B,clean,drag,44,4,59800.0,298300.0,-3.85,11.51,True
+vol2,S4083,B,clean,lift,196,4,60000.0,300300.0,-6.21,18.58,True
+vol2,S5010,,clean,drag,44,4,59900.0,300600.0,-4.93,10.89,True
+vol2,S5010,,clean,lift,196,4,60400.0,302300.0,-7.25,17.69,True
+vol2,S7012,B,clean,drag,44,4,60100.0,299700.0,-4.86,11.51,True
+vol2,S7012,B,clean,lift,196,4,60700.0,301400.0,-6.21,18.78,True
+vol2,S7012,B,clean: flap = 10 degs,drag,44,4,59500.0,299600.0,-6.87,8.47,False
+vol2,S7012,B,clean: flap = 10 degs,lift,196,4,60000.0,300500.0,-6.26,18.78,False
+vol2,S7012,B,clean: flap = 5 degs,drag,43,4,60300.0,299900.0,-6.87,10.46,False
+vol2,S7012,B,clean: flap = 5 degs,lift,196,4,60500.0,300800.0,-6.37,18.88,False
+vol2,S7055,,gurney flap (h/c = 0.4%),drag,44,5,60200.0,299700.0,-4.47,12.41,False
+vol2,S7055,,gurney flap (h/c = 0.4%),lift,204,4,60200.0,300200.0,-3.88,22.31,False
+vol2,S7055,,gurney flap (h/c = 1.0%),drag,24,2,99700.0,298900.0,-5.94,10.94,False
+vol2,S7055,,gurney flap (h/c = 1.0%),lift,102,2,100000.0,300100.0,-3.75,22.14,False
+vol2,S7075,A,"Zig-Zag trip type ""D"" @ x/c = 68% (h/c = 0.25%)",drag,44,4,60200.0,299700.0,-5.0,11.33,False
+vol2,S7075,A,"Zig-Zag trip type ""D"" @ x/c = 68% (h/c = 0.25%)",lift,196,4,60500.0,301100.0,-6.27,18.73,False
+vol2,S7075,A,"Zig-Zag trip type ""D"" @ x/c = 68% (h/c = 0.39%)",drag,33,3,99900.0,299100.0,-5.0,10.34,False
+vol2,S7075,A,"Zig-Zag trip type ""D"" @ x/c = 68% (h/c = 0.39%)",lift,147,3,100400.0,301100.0,-6.45,18.7,False
+vol2,S7075,A,"flap = 10 degs: Zig-Zag trip type ""D"" @ x/c = 68% (h/c = 0.25%)",drag,44,4,60300.0,297900.0,-7.15,9.34,False
+vol2,S7075,A,"flap = 10 degs: Zig-Zag trip type ""D"" @ x/c = 68% (h/c = 0.25%)",lift,196,4,60500.0,299800.0,-6.49,18.65,False
+vol2,S7075,A,"flap = 5 degs: Zig-Zag trip type ""D"" @ x/c = 68% (h/c = 0.25%)",drag,45,5,59300.0,299100.0,-5.97,11.34,False
+vol2,S7075,A,"flap = 5 degs: Zig-Zag trip type ""D"" @ x/c = 68% (h/c = 0.25%)",lift,196,4,59800.0,300500.0,-6.3,18.52,False
+vol2,S7075,A,plain trip @ x/c = 68% (h/c = 0.17%; w/c = 2.0%),drag,34,4,99800.0,300000.0,-5.0,11.34,False
+vol2,S7075,A,plain trip @ x/c = 68% (h/c = 0.17%; w/c = 2.0%),lift,147,3,100800.0,300900.0,-6.3,18.54,False
+vol2,S7075,B,"Zig-Zag trip type ""D"" @ x/c = 68% (h/c = 0.25%)",drag,44,4,59900.0,300100.0,-5.23,10.15,False
+vol2,S7075,B,"Zig-Zag trip type ""D"" @ x/c = 68% (h/c = 0.25%)",lift,196,4,60500.0,301600.0,-6.58,18.58,False
+vol2,S8025,,clean,drag,44,4,60000.0,301100.0,-6.68,8.68,True
+vol2,S8025,,clean,lift,196,4,60300.0,302000.0,-7.13,17.99,True
+vol2,S822,,"Zig-Zag trip type ""C"" @ x/c = 2% u.s. & 5% l.s. (h/c = 0.19%)",drag,43,4,100400.0,401800.0,-4.18,11.17,False
+vol2,S822,,"Zig-Zag trip type ""C"" @ x/c = 2% u.s. & 5% l.s. (h/c = 0.19%)",lift,180,4,101200.0,403900.0,-6.45,18.47,False
+vol2,S822,,clean,lift,49,1,101200.0,101200.0,-6.35,18.3,True
+vol2,S822,,plain trip @ x/c = 2% u.s. & 5% l.s. (h/c = 0.19%; w/c = 1.0%),lift,49,1,100900.0,100900.0,-6.66,18.41,False
+vol2,S823,,"Zig-Zag trip type ""C"" @ x/c = 2% u.s. & 5% l.s. (h/c = 0.19%)",drag,41,4,100700.0,402800.0,-3.69,11.49,False
+vol2,S823,,"Zig-Zag trip type ""C"" @ x/c = 2% u.s. & 5% l.s. (h/c = 0.19%)",lift,184,4,101300.0,404600.0,-6.16,18.83,False
+vol2,SD7037,B,clean,drag,45,5,59600.0,300400.0,-4.85,11.54,True
+vol2,SD7037,B,clean,lift,196,4,60300.0,300900.0,-6.14,18.77,True
+vol2,SD7037,B,clean: flap = 10 degs,drag,48,6,59500.0,301400.0,-7.84,11.54,False
+vol2,SD7037,B,clean: flap = 10 degs,lift,196,4,60000.0,300100.0,-6.06,18.99,False
+vol2,SD7037,B,clean: flap = 5 degs,drag,45,5,59900.0,301900.0,-5.81,11.54,False
+vol2,SD7037,B,clean: flap = 5 degs,lift,196,4,60600.0,300100.0,-6.15,18.89,False
+vol2,SD7037,C,clean,drag,44,4,60300.0,298900.0,-4.89,11.04,True
+vol2,SD7037,C,clean,lift,196,4,60300.0,301100.0,-6.54,18.24,True
+vol2,SD7037,C,gurney flap (h/c = 0.4%),drag,41,4,60100.0,299300.0,-5.31,10.04,False
+vol2,SD7037,C,gurney flap (h/c = 0.4%),lift,204,4,60300.0,300500.0,-6.05,20.42,False
+vol3,A18,,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s.",drag,40,4,103018.0,300494.0,-4.66,12.5,False
+vol3,A18,,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s.",lift,171,3,99950.0,299997.0,-9.05,20.72,False
+vol3,Avistar,,clean,drag,57,4,100000.0,402100.0,-5.44,9.9,True
+vol3,Avistar,,clean,lift,259,5,100900.0,504100.0,-7.28,20.4,True
+vol3,BW-3,,"Zig-Zag trip type ""C"" @ u.s. x/c = 2% & l.s. x/c = 5%",lift,176,4,100000.0,400600.0,-5.65,19.82,False
+vol3,BW-3,,"Zig-Zag trip type ""C"" @ u.s. x/c = 2% & l.s. x/c = 5% (h = 0.023"")",drag,38,5,99700.0,402400.0,-3.64,10.42,False
+vol3,BW-3,,clean,drag,50,5,59400.0,397300.0,-3.16,11.83,True
+vol3,BW-3,,clean,lift,217,5,60000.0,399300.0,-5.64,19.96,True
+vol3,CG Ultimate,,clean,drag,79,6,100500.0,502600.0,-5.16,10.78,True
+vol3,CG Ultimate,,clean,lift,245,5,101100.0,505400.0,-6.78,18.92,True
+vol3,Clark-Y,B,"Zig-Zag trip type ""C"" @ u.s. x/c = 2% & l.s. x/c = 5% (h = 0.023"")",drag,43,5,99600.0,400700.0,-4.7,10.86,False
+vol3,Clark-Y,B,"Zig-Zag trip type ""C"" @ u.s. x/c = 2% & l.s. x/c = 5% (h = 0.023"")",lift,196,4,100600.0,402800.0,-6.77,18.84,False
+vol3,Clark-Y,B,clean,drag,57,7,59500.0,399900.0,-4.7,12.8,True
+vol3,Clark-Y,B,clean,lift,245,5,60900.0,401900.0,-6.71,18.99,True
+vol3,DH4009,,clean,drag,59,5,100000.0,501500.0,-3.81,10.16,True
+vol3,DH4009,,clean,lift,240,5,101100.0,504500.0,-7.23,18.17,True
+vol3,E231,,clean,drag,81,7,60800.0,400400.0,-4.57,11.86,True
+vol3,E231,,clean,lift,245,5,61100.0,402800.0,-6.18,19.32,True
+vol3,E374,B,clean,drag,65,4,60200.0,301200.0,-6.4,9.97,True
+vol3,E374,B,clean,lift,196,4,60800.0,302100.0,-7.03,18.28,True
+vol3,E387,C,clean (used for validating UIUC data against LTPT data),drag,76,5,59885.0,458992.0,-4.13,11.27,True
+vol3,E387,C,clean (used for validating UIUC data against LTPT data),lift,245,5,60043.0,459546.0,-6.17,18.42,True
+vol3,E387,D,"clean (6"" chord)",drag,16,1,59507.0,59507.0,-4.25,10.94,True
+vol3,E387,D,"clean (6"" chord)",lift,84,2,60019.0,199878.0,-7.26,19.12,True
+vol3,E472,,clean,drag,83,7,100300.0,501400.0,-3.14,14.71,True
+vol3,E472,,clean,lift,244,5,101000.0,504600.0,-6.98,20.55,True
+vol3,ESA,,clean,drag,64,5,100500.0,403800.0,-4.67,11.9,True
+vol3,ESA,,clean,lift,193,4,101000.0,402700.0,-6.2,19.11,True
+vol3,Falcon 56 Mk III,,clean,drag,70,5,100200.0,401700.0,-5.27,12.24,True
+vol3,Falcon 56 Mk III,,clean,lift,196,4,101100.0,403200.0,-6.59,19.76,True
+vol3,Goe 417a,,clean,drag,47,5,59300.0,398800.0,-3.77,11.76,True
+vol3,Goe 417a,,clean,lift,209,5,60200.0,398900.0,-5.71,19.71,True
+vol3,LRN1007,B,clean,drag,66,5,59500.0,298700.0,-5.5,11.88,True
+vol3,LRN1007,B,clean,lift,196,4,60000.0,300400.0,-7.12,18.32,True
+vol3,PT-40,A,clean,drag,64,4,100600.0,399500.0,-5.91,11.93,True
+vol3,PT-40,A,clean,lift,196,4,100800.0,402500.0,-6.8,18.6,True
+vol3,PT-40,B,clean; open bay,drag,62,4,99700.0,399100.0,-2.9,12.59,False
+vol3,PT-40,B,clean; open bay,lift,177,4,100900.0,402100.0,-6.34,21.07,False
+vol3,RG14,,clean,drag,64,4,60400.0,300300.0,-5.28,10.14,True
+vol3,RG14,,clean,lift,196,4,60400.0,301900.0,-6.72,18.61,True
+vol3,RG15,C,flap = 15 degs,lift,98,2,100300.0,200300.0,-7.12,18.47,False
+vol3,RG15,C,flap = 2.5 degs,drag,68,4,60056.0,299791.0,-7.14,9.36,False
+vol3,RG15,C,flap = 2.5 degs,lift,230,4,60038.0,299742.0,-8.99,20.0,False
+vol3,RG15,C,flap = 20 degs,lift,98,2,100400.0,199900.0,-6.95,18.29,False
+vol3,RG15,C,flap = 25 degs,lift,98,2,100200.0,199600.0,-7.19,18.39,False
+vol3,S6063,,clean,drag,60,4,60000.0,300600.0,-4.91,9.44,True
+vol3,S6063,,clean,lift,196,4,60200.0,302000.0,-6.39,18.88,True
+vol3,S7012,B,"clean, flap = 2.5 degs",drag,64,4,59938.0,299562.0,-5.68,9.77,False
+vol3,S7012,B,"clean, flap = 2.5 degs",lift,210,4,60028.0,300168.0,-9.2,20.04,False
+vol3,S7012,B,"flap = 0 degs; Zig-Zag trip type ""C"" @ u.s. x/c=2% & l.s. x/c=5% (h = 0.023"")",drag,29,4,100500.0,300100.0,-2.92,11.05,False
+vol3,S7012,B,"flap = 0 degs; Zig-Zag trip type ""C"" @ u.s. x/c=2% & l.s. x/c=5% (h = 0.023"")",lift,139,3,100600.0,302000.0,-6.57,19.17,False
+vol3,S7012,B,flap = 15 degs,lift,98,2,99800.0,200000.0,-6.44,19.11,False
+vol3,S7012,B,flap = 20 degs,lift,98,2,99900.0,199700.0,-6.17,19.08,False
+vol3,S7012,B,flap = 25 degs,lift,98,2,100000.0,199700.0,-6.31,19.08,False
+vol3,S7075,A,"flap = 0 degs: Zig-Zag trip type ""E"" @ x/c = 58.3% (h = 0.017"")",drag,67,4,60300.0,299500.0,-5.08,11.36,False
+vol3,S7075,A,"flap = 0 degs: Zig-Zag trip type ""E"" @ x/c = 58.3% (h = 0.017"")",lift,196,4,60700.0,301400.0,-6.63,18.87,False
+vol3,S7075,A,flap = 0 degs: clean,drag,60,4,59800.0,299400.0,-4.03,10.37,False
+vol3,S7075,A,flap = 0 degs: clean,lift,196,4,60200.0,301500.0,-6.41,18.75,False
+vol3,S7075,B,flap = 0 degs,drag,64,4,60300.0,299800.0,-5.23,10.21,False
+vol3,S7075,B,flap = 0 degs,lift,196,4,60500.0,301500.0,-6.53,18.44,False
+vol3,S8036,,clean,drag,92,8,99700.0,502900.0,-7.02,12.52,True
+vol3,S8036,,clean,lift,261,5,101200.0,504800.0,-6.81,22.48,True
+vol3,S8037,,clean,drag,85,5,100500.0,501900.0,-4.17,12.26,True
+vol3,S8037,,clean,lift,281,5,101100.0,504500.0,-7.31,22.84,True
+vol3,S8052,,clean,drag,86,7,100200.0,502300.0,-6.06,11.38,True
+vol3,S8052,,clean,lift,248,5,101000.0,503900.0,-6.82,19.53,True
+vol3,SA7035,,clean,drag,89,5,59893.0,299447.0,-6.53,11.84,True
+vol3,SA7035,,clean,lift,295,5,60006.0,299769.0,-9.03,20.44,True
+vol3,SA7036,A,clean,drag,72,4,100036.0,299385.0,-6.0,11.51,True
+vol3,SA7036,A,clean,lift,234,4,99979.0,299899.0,-9.07,20.44,True
+vol3,SA7036,B,clean,drag,70,4,99750.0,299784.0,-5.92,12.1,True
+vol3,SA7036,B,clean,lift,236,4,99946.0,300009.0,-8.93,20.49,True
+vol3,SA7038,,clean,drag,71,5,99713.0,299315.0,-5.86,11.76,True
+vol3,SA7038,,clean,lift,236,4,99896.0,299943.0,-9.2,20.31,True
+vol3,SD7032,D,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s.",drag,36,3,99943.0,299568.0,-6.22,12.34,False
+vol3,SD7032,D,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s.",lift,171,3,100034.0,299868.0,-9.05,20.31,False
+vol3,SD7037,B,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s.",drag,36,3,99934.0,299298.0,-4.61,12.42,False
+vol3,SD7037,B,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s.",lift,177,3,99914.0,299744.0,-9.11,20.22,False
+vol3,SD7037,D,clean,drag,64,4,59200.0,295100.0,-5.09,10.4,True
+vol3,SD7037,D,clean,lift,196,4,59200.0,296000.0,-6.6,18.85,True
+vol3,SD7037,D,with upper surface covering,drag,17,1,196300.0,196300.0,-4.98,11.35,False
+vol3,SD7037,D,with upper surface covering,lift,49,1,197500.0,197500.0,-6.36,18.56,False
+vol3,SD7037,E,"clean, LE flap = -3 degs, TE flap = -2.5 degs",drag,57,3,105616.0,299430.0,-6.33,13.02,False
+vol3,SD7037,E,"clean, LE flap = -3 degs, TE flap = -2.5 degs",lift,177,3,99967.0,300106.0,-9.14,20.19,False
+vol3,SD7037,E,"clean, LE flap = 0 degs, TE flap = 0 degs",drag,52,3,99678.0,299364.0,-5.19,12.23,True
+vol3,SD7037,E,"clean, LE flap = 0 degs, TE flap = 0 degs",lift,177,3,99885.0,300044.0,-9.11,20.29,True
+vol3,SD7037,E,"clean, LE flap = 0 degs, TE flap = 5 degs",drag,53,3,100009.0,299247.0,-7.22,11.4,False
+vol3,SD7037,E,"clean, LE flap = 0 degs, TE flap = 5 degs",lift,177,3,99904.0,299849.0,-9.12,20.27,False
+vol3,SD7037,E,"clean, LE flap = 2.5 degs, TE flap = 2.5 degs",drag,55,3,99786.0,298981.0,-5.22,14.18,False
+vol3,SD7037,E,"clean, LE flap = 2.5 degs, TE flap = 2.5 degs",lift,177,3,99912.0,299914.0,-9.12,20.15,False
+vol3,SD7062,B,"Zig-Zag trip type ""C"" @ u.s. x/c=2% & l.s. x/c=5% (h = 0.023"")",drag,45,4,100300.0,401200.0,-5.41,11.55,False
+vol3,SD7062,B,"Zig-Zag trip type ""C"" @ u.s. x/c=2% & l.s. x/c=5% (h = 0.023"")",lift,196,4,100600.0,402300.0,-5.87,19.48,False
+vol3,SD7062,B,clean,drag,71,7,59900.0,399900.0,-5.53,14.67,True
+vol3,SD7062,B,clean,lift,245,5,60300.0,401400.0,-5.85,19.85,True
+vol3,SD7080,,clean,drag,72,4,99943.0,299767.0,-6.19,11.26,True
+vol3,SD7080,,clean,lift,271,5,59972.0,300010.0,-9.19,20.51,True
+vol3,SG6040,,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s.",drag,36,4,137122.0,500268.0,-5.96,10.98,False
+vol3,SG6040,,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s.",lift,332,6,100006.0,499355.0,-9.13,20.55,False
+vol3,SG6040,,clean,drag,124,9,99872.0,498293.0,-8.07,14.49,True
+vol3,SG6040,,clean,lift,348,6,100032.0,499595.0,-9.02,20.73,True
+vol3,SG6041,,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s.",drag,39,3,144195.0,498804.0,-5.87,12.54,False
+vol3,SG6041,,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s.",lift,314,6,99900.0,500193.0,-9.02,20.51,False
+vol3,SG6041,,clean,drag,110,6,99837.0,498408.0,-7.41,12.12,True
+vol3,SG6041,,clean,lift,330,6,99924.0,500033.0,-9.0,20.45,True
+vol3,SG6042,,"LE tape 0.0065"" thick from 5% l.s. to 5% u.s.",drag,13,1,299822.0,299822.0,-6.15,12.51,False
+vol3,SG6042,,"LE tape 0.0065"" thick from 5% l.s. to 5% u.s.",lift,59,1,299791.0,299791.0,-8.93,19.97,False
+vol3,SG6042,,"Re = 300,000: clean & plain trip (h = 0.006"") @ x/c = 5%, 15%, 25%, 35%, 45%",drag,14,7,298038.0,298876.0,4.13,4.67,False
+vol3,SG6042,,"Re = 300,000: clean & plain trip @ x/c = 35% (h = 0.006"", 0.012"", 0.018"", 0.024"")",drag,7,5,296406.0,298582.0,4.12,4.65,False
+vol3,SG6042,,"Re = 300,000: clean & zigzag trip Type C @ 2% u.s. & 5% l.s. (h = 0.005"", 0.010"", 0.014"", 0.018"", 0.023"")",drag,85,7,298882.0,299932.0,-6.14,12.43,False
+vol3,SG6042,,"Re = 300,000: clean & zigzag trip Type C @ 2% u.s. & 5% l.s. (h = 0.005"", 0.010"", 0.014"", 0.018"", 0.023"")",lift,354,6,299607.0,300061.0,-9.02,20.11,False
+vol3,SG6042,,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s. (Cm @ 500,000 is incorrect)",drag,41,5,149755.0,500070.0,-6.25,12.38,False
+vol3,SG6042,,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s. (Cm @ 500,000 is incorrect)",lift,320,6,99944.0,499853.0,-8.92,20.48,False
+vol3,SG6042,,clean,drag,109,8,99645.0,498548.0,-5.32,13.35,True
+vol3,SG6042,,clean,lift,344,6,99991.0,499434.0,-8.98,20.44,True
+vol3,SG6043,,"Re = 200,000: clean & plain trip (h = 0.006"") @ x/c = 5%, 15%, 25%, 35%, 45%",drag,18,5,198814.0,199574.0,5.53,6.67,False
+vol3,SG6043,,"Re = 300,000: clean & plain trip (h = 0.006"") @ x/c = 5%, 15%, 25%, 35%, 45%",drag,12,6,297704.0,298926.0,4.82,5.64,False
+vol3,SG6043,,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s. (Cm @ 500,000 is incorrect)",drag,40,5,138371.0,498927.0,-6.2,10.74,False
+vol3,SG6043,,"Zigzag trip Type C (h = 0.023"") @ 2% u.s. & 5% l.s. (Cm @ 500,000 is incorrect)",lift,326,6,99939.0,499358.0,-9.12,20.28,False
+vol3,SG6043,,clean,drag,111,9,99681.0,498423.0,-6.32,13.61,True
+vol3,SG6043,,clean,lift,348,6,99911.0,499253.0,-8.99,20.5,True
+vol3,Trainer 60,,clean,drag,83,7,100800.0,504000.0,-4.17,13.27,True
+vol3,Trainer 60,,clean,lift,258,5,101700.0,506800.0,-6.77,20.7,True
+vol3,USNPS-4,,clean,drag,48,4,99800.0,398300.0,-4.97,13.68,True
+vol3,USNPS-4,,clean,lift,196,4,100800.0,401800.0,-6.97,20.1,True
+vol3,Ultra-Sport 1000,,clean,drag,75,5,101100.0,504100.0,-3.15,12.27,True
+vol3,Ultra-Sport 1000,,clean,lift,245,5,101800.0,507200.0,-6.64,18.98,True
+vol4,E387,E,"'u.s.t. located at 2% chord, l.s.t. located at 5% chord'",drag,75,4,100062.0,500060.0,-6.28,12.17,False
+vol4,E387,E,"'u.s.t. located at 2% chord, l.s.t. located at 5% chord'",lift,233,5,99963.0,499933.0,-10.17,20.13,False
+vol4,E387,E,clean,drag,112,6,100029.0,500094.0,-6.25,12.2,True
+vol4,E387,E,clean,lift,323,7,100064.0,499909.0,-10.21,20.12,True
+vol4,FX 63-137,C,"'u.s.t. located at 2% chord, l.s.t. located at 5% chord'",drag,96,5,100069.0,499532.0,-7.26,13.23,False
+vol4,FX 63-137,C,"'u.s.t. located at 2% chord, l.s.t. located at 5% chord'",lift,305,5,99985.0,499970.0,-10.15,20.2,False
+vol4,FX 63-137,C,clean,drag,110,5,100019.0,499818.0,-8.29,14.29,True
+vol4,FX 63-137,C,clean,lift,305,5,100019.0,499848.0,-10.2,20.3,True
+vol4,S822,B,'clean',drag,125,5,100174.0,499867.0,-10.29,14.23,True
+vol4,S822,B,'clean',lift,310,6,100027.0,499698.0,-10.3,20.24,True
+vol4,S822,B,"'u.s.t. located at 2% chord, l.s.t. located at 5% chord'",drag,122,5,99847.0,499806.0,-10.33,14.22,False
+vol4,S822,B,"'u.s.t. located at 2% chord, l.s.t. located at 5% chord'",lift,310,6,100074.0,499891.0,-10.27,20.1,False
+vol4,S834,,'clean',drag,118,5,99982.0,499497.0,-10.21,13.31,True
+vol4,S834,,'clean',lift,331,7,100033.0,499966.0,-10.31,20.2,True
+vol4,S834,,"'u.s.t. located at 2% chord, l.s.t. located at 5% chord'",drag,120,5,100159.0,499211.0,-10.21,13.28,False
+vol4,S834,,"'u.s.t. located at 2% chord, l.s.t. located at 5% chord'",lift,331,7,99954.0,500141.0,-10.25,20.24,False
+vol4,SD2030,B,'clean',drag,77,7,100002.0,501810.0,-6.53,13.39,True
+vol4,SD2030,B,'clean',lift,211,5,99958.0,500252.0,-9.99,20.34,True
+vol4,SD2030,B,"'u.s.t. located at 2% chord, l.s.t. located at 5% chord'",drag,76,4,100118.0,499335.0,-6.02,12.41,False
+vol4,SD2030,B,"'u.s.t. located at 2% chord, l.s.t. located at 5% chord'",lift,217,5,99923.0,500249.0,-10.03,20.34,False
+vol4,SH3055,,'clean',drag,90,4,100003.0,499564.0,-9.22,15.42,True
+vol4,SH3055,,'clean',lift,244,4,99991.0,500174.0,-10.16,20.24,True
+vol4,SH3055,,"'u.s.t. located at 2% chord, l.s.t. located at 5% chord'",drag,85,4,100002.0,499693.0,-9.15,14.36,False
+vol4,SH3055,,"'u.s.t. located at 2% chord, l.s.t. located at 5% chord'",lift,244,4,99926.0,500080.0,-10.23,20.4,False
+vol5,AG12,,Clean,drag,118,7,39617.3,300060.2,-3.07,11.32,True
+vol5,AG12,,Clean,lift,231,7,40024.1,300524.3,-3.11,11.12,True
+vol5,AG16,,Clean,drag,119,7,40171.5,300032.3,-3.1,11.32,True
+vol5,AG16,,Clean,lift,231,7,39931.4,300036.9,-3.09,11.17,True
+vol5,AG24,,Clean,drag,161,7,60000.9,400101.5,-5.98,11.49,True
+vol5,AG24,,Clean,lift,425,7,59942.9,400366.1,-7.91,20.36,True
+vol5,AG35-r,,Clean,drag,138,6,59903.7,299680.8,-5.95,11.48,True
+vol5,AG35-r,,Clean,lift,306,6,60018.0,302641.7,-5.97,14.35,True
+vol5,AG40d-02r fn10,,"Clean, Flap = -10°",drag,18,1,99996.1,99996.1,-2.02,11.34,False
+vol5,AG40d-02r fn10,,"Clean, Flap = -10°",lift,35,1,100034.5,100034.5,-2.07,11.31,False
+vol5,AG40d-02r fn15,,"Clean, Flap = -15°",drag,17,1,99973.0,99973.0,0.01,12.23,False
+vol5,AG40d-02r fn15,,"Clean, Flap = -15°",lift,33,1,99998.8,99998.8,-0.01,12.29,False
+vol5,AG40d-02r fn2,,"Clean, Flap = -2°",drag,119,7,59761.2,498769.6,-3.08,10.3,False
+vol5,AG40d-02r fn2,,"Clean, Flap = -2°",lift,231,7,59988.5,500039.4,-3.08,10.35,False
+vol5,AG40d-02r fn2,,"Clean, Flap = -2°, gap sealed",drag,70,4,100093.1,500311.7,-3.04,11.2,False
+vol5,AG40d-02r fn2,,"Clean, Flap = -2°, gap sealed",lift,140,4,100045.5,500065.4,-3.06,11.19,False
+vol5,AG40d-02r fn5,,"Clean, Flap = -5°",drag,18,1,99879.9,99879.9,-3.02,10.25,False
+vol5,AG40d-02r fn5,,"Clean, Flap = -5°",lift,37,1,100048.7,100048.7,-3.06,11.18,False
+vol5,AG40d-02r fp0,,"Clean, Flap = 0°",drag,112,7,59910.7,449782.5,-3.06,10.28,True
+vol5,AG40d-02r fp0,,"Clean, Flap = 0°",lift,217,7,59887.1,450342.6,-3.07,10.34,True
+vol5,AG40d-02r fp0,,"Clean, Flap = 0°, gap sealed",drag,53,3,60061.0,200026.8,-3.96,11.25,True
+vol5,AG40d-02r fp0,,"Clean, Flap = 0°, gap sealed",lift,107,3,59955.5,199957.3,-4.06,11.16,True
+vol5,AG40d-02r fp10,,"Clean, Flap = 10°",drag,21,1,99980.6,99980.6,-9.07,7.24,False
+vol5,AG40d-02r fp10,,"Clean, Flap = 10°",lift,41,1,99943.4,99943.4,-9.16,7.24,False
+vol5,AG40d-02r fp15,,"Clean, Flap = 15°",drag,20,1,99859.8,99859.8,-10.18,6.18,False
+vol5,AG40d-02r fp15,,"Clean, Flap = 15°",lift,39,1,99893.4,99893.4,-10.11,6.22,False
+vol5,AG40d-02r fp2,,"Clean, Flap = 2°",drag,114,6,60191.0,299613.7,-5.1,9.26,False
+vol5,AG40d-02r fp2,,"Clean, Flap = 2°",lift,222,6,60036.3,299680.8,-5.09,9.35,False
+vol5,AG40d-02r fp20,,"Clean, Flap = 20°",drag,16,1,39997.3,39997.3,-10.43,5.04,False
+vol5,AG40d-02r fp20,,"Clean, Flap = 20°",lift,45,1,40131.5,40131.5,-10.16,12.06,False
+vol5,AG40d-02r fp30,,"Clean, Flap = 30°",lift,45,1,40006.9,40006.9,-10.1,12.0,False
+vol5,AG40d-02r fp4,,"Clean, Flap = 4°",drag,114,6,59857.3,299653.4,-7.09,8.27,False
+vol5,AG40d-02r fp4,,"Clean, Flap = 4°",lift,222,6,60058.8,300089.8,-7.12,8.3,False
+vol5,AG40d-02r fp4,,"Clean, Flap = 4°, gap sealed",drag,57,3,59818.4,199865.3,-6.12,8.25,False
+vol5,AG40d-02r fp4,,"Clean, Flap = 4°, gap sealed",lift,111,3,60057.8,199970.7,-6.1,8.25,False
+vol5,AG40d-02r fp5,,"Clean, Flap = 5°",drag,19,1,99856.8,99856.8,-7.14,8.22,False
+vol5,AG40d-02r fp5,,"Clean, Flap = 5°",lift,37,1,99994.0,99994.0,-7.12,8.24,False
+vol5,AG455ct-02r fn0.4,,"Clean, Flap = -0.4°",drag,101,6,60157.0,300031.8,-3.09,10.29,False
+vol5,AG455ct-02r fn0.4,,"Clean, Flap = -0.4°",lift,196,6,60020.0,300382.4,-3.05,10.22,False
+vol5,AG455ct-02r fn0.4,,"Clean, Flap = -0.4°, gap sealed",drag,24,2,59634.7,100024.0,-3.02,5.21,False
+vol5,AG455ct-02r fn0.4,,"Clean, Flap = -0.4°, gap sealed",lift,46,2,60000.1,99995.4,-3.05,5.18,False
+vol5,AG455ct-02r fn10.4,,"Clean, Flap = -10.4°",drag,32,2,59833.4,100143.9,-1.05,11.24,False
+vol5,AG455ct-02r fn10.4,,"Clean, Flap = -10.4°",lift,62,2,59965.6,99882.6,-1.06,11.34,False
+vol5,AG455ct-02r fn15.4,,"Clean, Flap = -15.4°",drag,32,2,60016.5,99941.4,-0.06,12.26,False
+vol5,AG455ct-02r fn15.4,,"Clean, Flap = -15.4°",lift,62,2,59980.3,99999.9,-0.07,12.29,False
+vol5,AG455ct-02r fn2.4,,"Clean, Flap = -2.4°",drag,119,7,59882.5,448918.9,-3.13,11.28,False
+vol5,AG455ct-02r fn2.4,,"Clean, Flap = -2.4°",lift,235,7,60092.6,450504.4,-3.08,11.2,False
+vol5,AG455ct-02r fn2.4,,"Clean, Flap = -2.4°, gap sealed",drag,24,2,99971.8,299689.4,-3.1,5.24,False
+vol5,AG455ct-02r fn2.4,,"Clean, Flap = -2.4°, gap sealed",lift,46,2,99879.0,300415.7,-3.04,5.29,False
+vol5,AG455ct-02r fn5.4,,"Clean, Flap = -5.4°",drag,32,2,59572.4,99977.7,-2.03,10.29,False
+vol5,AG455ct-02r fn5.4,,"Clean, Flap = -5.4°",lift,62,2,59962.8,100053.1,-2.08,10.33,False
+vol5,AG455ct-02r fp1.6,,"Clean, Flap = 1.6°",drag,85,5,39744.4,150129.3,-4.04,9.31,False
+vol5,AG455ct-02r fp1.6,,"Clean, Flap = 1.6°",lift,165,5,40057.9,150178.1,-4.07,9.29,False
+vol5,AG455ct-02r fp14.6,,"Clean, Flap = 14.6°",drag,32,2,60037.2,99966.4,-6.04,6.26,False
+vol5,AG455ct-02r fp14.6,,"Clean, Flap = 14.6°",lift,62,2,59832.4,100047.7,-6.08,6.25,False
+vol5,AG455ct-02r fp3.6,,"Clean, Flap = 3.6°",drag,85,5,39715.2,149668.0,-5.09,8.31,False
+vol5,AG455ct-02r fp3.6,,"Clean, Flap = 3.6°",lift,165,5,39943.7,149811.0,-5.1,8.28,False
+vol5,AG455ct-02r fp3.6,,"Clean, Flap = 3.6°, gap sealed",drag,26,2,39830.0,59794.0,-5.06,4.2,False
+vol5,AG455ct-02r fp3.6,,"Clean, Flap = 3.6°, gap sealed",lift,50,2,39971.6,59982.0,-5.05,4.17,False
+vol5,AG455ct-02r fp4.6,,"Clean, Flap = 4.6°",drag,32,2,59747.2,100056.5,-4.02,8.29,False
+vol5,AG455ct-02r fp4.6,,"Clean, Flap = 4.6°",lift,62,2,60041.9,99946.4,-4.04,8.3,False
+vol5,AG455ct-02r fp9.6,,"Clean, Flap = 9.6°",drag,32,2,59852.6,100062.5,-5.0,6.27,False
+vol5,AG455ct-02r fp9.6,,"Clean, Flap = 9.6°",lift,62,2,60133.4,100022.2,-5.09,7.32,False
+vol5,CAL1215j,,Clean,drag,99,5,99875.6,500090.8,-7.81,12.57,True
+vol5,CAL1215j,,Clean,lift,237,5,100085.4,500124.5,-8.09,20.21,True
+vol5,CAL2263m,,Clean,drag,114,6,59801.9,499823.0,-6.17,12.28,True
+vol5,CAL2263m,,Clean,lift,308,6,60090.5,500112.3,-8.1,20.13,True
+vol5,CAL4014l,,Clean,drag,96,5,99950.5,499702.6,-6.23,13.26,True
+vol5,CAL4014l,,Clean,lift,237,5,100011.7,500724.5,-8.16,20.0,True
+vol5,E387,E,Clean,drag,92,5,59888.7,459413.5,-6.31,12.15,True
+vol5,E387,E,Clean,lift,275,5,60014.5,459891.7,-10.25,20.02,True
+vol5,Flat Plate,,Baseline Leading Edge,lift,265,5,40020.7,119964.7,-2.08,24.12,False
+vol5,Flat Plate,,Large Cubes,lift,153,3,39883.7,100030.0,-5.04,21.96,False
+vol5,Flat Plate,,Large Holes,lift,98,2,60030.2,99886.8,-2.14,21.97,False
+vol5,Flat Plate,,Leading Edge Serrations A,lift,245,5,39980.2,120059.7,-2.27,22.07,False
+vol5,Flat Plate,,Leading Edge Serrations B,lift,245,5,39953.0,120041.3,-2.24,22.02,False
+vol5,Flat Plate,,Leading Edge Serrations C,lift,245,5,40070.0,119989.2,-2.24,22.0,False
+vol5,Flat Plate,,Leading Edge Serrations D,lift,245,5,39954.2,120001.4,-2.24,22.04,False
+vol5,Flat Plate,,Small Cubes,lift,147,3,40180.8,99926.1,-2.14,22.03,False
+vol5,Flat Plate,,Small Holes,lift,147,3,39983.3,100004.6,-2.08,22.11,False
+vol5,Flat Plate,,Square Wave,lift,245,5,39899.9,119962.7,-2.24,22.05,False
+vol5,MA409,,Clean,drag,83,5,40282.6,300087.5,-6.86,10.72,True
+vol5,MA409,,Clean,lift,301,5,40040.8,299936.8,-10.7,19.61,True
+vol5,NACA 43012A,,Clean,drag,126,6,59967.6,499444.3,-8.62,14.87,True
+vol5,NACA 43012A,,Clean,lift,322,6,59982.1,499659.0,-10.07,20.13,True
+vol5,S1223,,Clean,lift,528,8,80084.2,250201.3,-10.09,24.31,True
+vol5,S1223,,Gurney Flap of h/c = 1.04%,lift,276,4,160021.2,249912.4,-10.07,24.3,False
+vol5,S1223,,Gurney Flap of h/c = 1.56%,lift,276,4,159958.2,249984.2,-10.04,24.29,False
+vol5,S1223,,Gurney Flap of h/c = 3.12%,lift,345,5,139951.4,250151.3,-10.07,24.28,False
+vol5,S1223,,Gurney Flap of h/c = 4.17%,lift,276,4,159958.7,250159.5,-10.06,24.27,False
+vol5,S1223,,u.s.t. of h/c = 0.11% at x/c = 15%,lift,122,2,160026.9,179996.8,-10.17,20.27,False
+vol5,S1223,,u.s.t. of h/c = 0.19% at x/c = 15%,lift,122,2,159946.5,179986.6,-10.1,20.24,False
+vol5,S8064,,Clean,drag,97,5,99850.6,499910.8,-8.09,12.25,True
+vol5,S8064,,Clean,lift,247,5,99975.6,500302.8,-8.19,20.17,True
+vol5,S9000 fp0,,"Clean, Flap = 0°",drag,115,6,59948.2,500351.2,-8.2,11.32,True
+vol5,S9000 fp0,,"Clean, Flap = 0°",lift,306,6,60093.5,499996.5,-10.13,20.1,True
+vol5,S9000 fp2.5,,"Clean, Flap = 2.5°",drag,113,6,60088.0,500103.6,-8.17,11.28,False
+vol5,S9000 fp2.5,,"Clean, Flap = 2.5°",lift,300,6,60052.1,500022.8,-10.13,20.17,False
+vol5,S9000 fp5,,"Clean, Flap = 5°",drag,114,6,60069.0,500121.8,-8.15,11.21,False
+vol5,S9000 fp5,,"Clean, Flap = 5°",lift,298,6,60053.3,500111.6,-10.13,20.13,False
+vol6,AG40d-02r,,"Clean, Flap = 0°",drag,83,5,99839.9,499203.9,-6.39,10.18,True
+vol6,AG40d-02r,,"Clean, Flap = 0°",lift,233,5,99994.8,499634.3,-10.14,20.03,True
+vol6,AG40d-02r fn10,,"Clean, Flap = -10°",drag,80,5,100010.7,499080.9,-4.19,12.17,False
+vol6,AG40d-02r fn10,,"Clean, Flap = -10°",lift,225,5,99982.8,499801.2,-9.17,18.12,False
+vol6,AG40d-02r fn15,,"Clean, Flap = -15°",drag,81,5,99936.9,500304.7,-3.14,13.31,False
+vol6,AG40d-02r fn15,,"Clean, Flap = -15°",lift,231,5,99930.7,500080.8,-8.17,18.05,False
+vol6,AG40d-02r fn20,,"Clean, Flap = -20°",drag,84,5,100039.5,499695.7,-2.17,14.28,False
+vol6,AG40d-02r fn20,,"Clean, Flap = -20°",lift,225,5,100029.0,500098.0,-8.07,18.09,False
+vol6,AG40d-02r fn5,,"Clean, Flap = -5°",drag,67,4,100020.6,399771.9,-5.35,11.24,False
+vol6,AG40d-02r fn5,,"Clean, Flap = -5°",lift,176,4,99988.5,400182.4,-10.26,15.92,False
+vol6,AG40d-02r fp10,,"Clean, Flap = 10°",drag,88,5,99795.6,499894.6,-9.32,9.08,False
+vol6,AG40d-02r fp10,,"Clean, Flap = 10°",lift,227,5,99852.1,499995.4,-10.28,15.91,False
+vol6,AG40d-02r fp15,,"Clean, Flap = 15°",drag,92,5,100083.9,499259.7,-10.27,9.04,False
+vol6,AG40d-02r fp15,,"Clean, Flap = 15°",lift,229,5,100010.9,500554.6,-10.26,14.93,False
+vol6,AG40d-02r fp20,,"Clean, Flap = 20°",drag,67,4,100077.5,399591.3,-10.28,8.02,False
+vol6,AG40d-02r fp20,,"Clean, Flap = 20°",lift,184,4,100011.0,399618.1,-10.28,13.96,False
+vol6,AG40d-02r fp25,,"Clean, Flap = 25°",drag,60,4,99904.2,400126.2,-9.29,6.12,False
+vol6,AG40d-02r fp25,,"Clean, Flap = 25°",lift,178,4,100558.3,401769.5,-10.29,13.86,False
+vol6,AG40d-02r fp30,,"Clean, Flap = 30°",lift,168,4,100953.9,403208.1,-10.29,13.98,False
+vol6,AG40d-02r fp40,,"Clean, Flap = 40°",lift,162,4,101890.3,407704.6,-10.26,13.95,False
+vol6,AG40d-02r fp5,,"Clean, Flap = 5°",drag,81,5,99914.3,499053.7,-8.27,8.15,False
+vol6,AG40d-02r fp5,,"Clean, Flap = 5°",lift,223,5,100071.2,499607.6,-10.32,14.02,False
+vol6,AG455ct-02r fn0.4,,"Clean, Flap = -0.4°",drag,69,5,99989.3,499662.2,-5.25,9.15,False
+vol6,AG455ct-02r fn0.4,,"Clean, Flap = -0.4°",lift,225,5,100019.1,500541.5,-10.31,19.96,False
+vol6,AG455ct-02r fn10.4,,"Clean, Flap = -10.4°",drag,74,5,100098.2,499978.9,-3.25,12.17,False
+vol6,AG455ct-02r fn10.4,,"Clean, Flap = -10.4°",lift,213,5,100089.2,499972.4,-8.17,18.09,False
+vol6,AG455ct-02r fn15.4,,"Clean, Flap = -15.4°",drag,73,5,100005.3,499329.7,-2.13,13.27,False
+vol6,AG455ct-02r fn15.4,,"Clean, Flap = -15.4°",lift,231,5,99985.8,499873.6,-8.18,18.06,False
+vol6,AG455ct-02r fn20.4,,"Clean, Flap = -20.4°",drag,81,5,99905.9,499548.5,-2.17,14.21,False
+vol6,AG455ct-02r fn20.4,,"Clean, Flap = -20.4°",lift,233,5,100124.4,500043.2,-10.21,20.19,False
+vol6,AG455ct-02r fn5.4,,"Clean, Flap = -5.4°",drag,74,5,99982.9,499686.1,-4.28,10.25,False
+vol6,AG455ct-02r fn5.4,,"Clean, Flap = -5.4°",lift,225,5,99955.9,499778.0,-10.1,16.03,False
+vol6,AG455ct-02r fp14.6,,"Clean, Flap = 14.6°",drag,77,5,100064.4,499715.4,-10.29,6.08,False
+vol6,AG455ct-02r fp14.6,,"Clean, Flap = 14.6°",lift,219,5,99980.2,499798.7,-10.2,15.0,False
+vol6,AG455ct-02r fp19.6,,"Clean, Flap = 19.6°",drag,65,4,100171.8,400106.5,-10.13,6.08,False
+vol6,AG455ct-02r fp19.6,,"Clean, Flap = 19.6°",lift,160,4,100084.1,400432.0,-10.58,12.02,False
+vol6,AG455ct-02r fp24.6,,"Clean, Flap = 24.6°",drag,58,4,100085.4,400728.7,-10.07,4.22,False
+vol6,AG455ct-02r fp24.6,,"Clean, Flap = 24.6°",lift,152,4,100445.3,402141.2,-10.25,11.96,False
+vol6,AG455ct-02r fp29.6,,"Clean, Flap = 29.6°",drag,62,4,100161.8,399801.9,-10.66,5.41,False
+vol6,AG455ct-02r fp29.6,,"Clean, Flap = 29.6°",lift,156,4,100949.2,403001.1,-10.31,11.95,False
+vol6,AG455ct-02r fp39.6,,"Clean, Flap = 39.6°",drag,42,3,100590.9,300397.1,-9.86,3.49,False
+vol6,AG455ct-02r fp39.6,,"Clean, Flap = 39.6°",lift,111,3,101960.8,305953.4,-10.21,7.94,False
+vol6,AG455ct-02r fp4.6,,"Clean, Flap = 4.6°",drag,77,5,99825.3,499619.5,-7.28,8.16,False
+vol6,AG455ct-02r fp4.6,,"Clean, Flap = 4.6°",lift,209,5,100028.0,500321.8,-10.16,13.98,False
+vol6,AG455ct-02r fp9.6,,"Clean, Flap = 9.6°",drag,76,5,100000.3,499508.0,-8.71,7.06,False
+vol6,AG455ct-02r fp9.6,,"Clean, Flap = 9.6°",lift,203,5,99990.9,499919.8,-10.24,12.96,False
+vol6,W1011-20 f0,,"Clean, Cf/C = 20%, Flap = 0°",drag,59,3,100114.9,399111.7,-8.38,11.21,True
+vol6,W1011-20 f0,,"Clean, Cf/C = 20%, Flap = 0°",lift,151,3,100055.6,399867.3,-10.27,15.03,True
+vol6,W1011-20 fp10,,"Clean, Cf/C = 20%, Flap = 10°",drag,58,3,99982.1,399397.9,-9.32,11.12,False
+vol6,W1011-20 fp10,,"Clean, Cf/C = 20%, Flap = 10°",lift,139,3,100002.8,399786.1,-10.31,13.88,False
+vol6,W1011-20 fp15,,"Clean, Cf/C = 20%, Flap = 15°",drag,39,2,199972.6,399291.9,-9.32,10.16,False
+vol6,W1011-20 fp15,,"Clean, Cf/C = 20%, Flap = 15°",lift,137,3,100049.7,399834.9,-10.3,13.98,False
+vol6,W1011-20 fp20,,"Clean, Cf/C = 20%, Flap = 20°",drag,56,3,99968.8,399799.5,-9.41,10.15,False
+vol6,W1011-20 fp20,,"Clean, Cf/C = 20%, Flap = 20°",lift,135,3,99889.4,400055.6,-10.46,12.97,False
+vol6,W1011-20 fp25,,"Clean, Cf/C = 20%, Flap = 25°",drag,37,2,199731.5,400067.2,-9.38,9.01,False
+vol6,W1011-20 fp25,,"Clean, Cf/C = 20%, Flap = 25°",lift,131,3,100066.9,399965.2,-10.42,11.92,False
+vol6,W1011-20 fp30,,"Clean, Cf/C = 20%, Flap = 30°",drag,52,3,99860.1,399758.0,-9.33,9.16,False
+vol6,W1011-20 fp30,,"Clean, Cf/C = 20%, Flap = 30°",lift,139,3,100034.8,399954.0,-10.32,13.96,False
+vol6,W1011-20 fp35,,"Clean, Cf/C = 20%, Flap = 35°",lift,131,3,100027.5,399986.2,-10.37,11.85,False
+vol6,W1011-20 fp40,,"Clean, Cf/C = 20%, Flap = 40°",drag,8,1,199809.3,199809.3,-8.25,6.17,False
+vol6,W1011-20 fp40,,"Clean, Cf/C = 20%, Flap = 40°",lift,121,3,100074.2,399955.5,-10.43,9.9,False
+vol6,W1011-20 fp45,,"Clean, Cf/C = 20%, Flap = 45°",lift,119,3,100035.1,399945.7,-10.27,9.92,False
+vol6,W1011-20 fp5,,"Clean, Cf/C = 20%, Flap = 5°",drag,39,2,200075.3,399694.6,-8.34,11.19,False
+vol6,W1011-20 fp5,,"Clean, Cf/C = 20%, Flap = 5°",lift,145,3,99950.8,399973.8,-10.45,14.91,False
+vol6,W1011-20 fp50,,"Clean, Cf/C = 20%, Flap = 50°",drag,8,1,199842.0,199842.0,-8.21,6.09,False
+vol6,W1011-20 fp50,,"Clean, Cf/C = 20%, Flap = 50°",lift,115,3,99882.8,399897.3,-10.26,9.03,False
+vol6,W1011-20 fp55,,"Clean, Cf/C = 20%, Flap = 55°",lift,111,3,100006.4,399804.6,-10.36,8.03,False
+vol6,W1011-20 fp60,,"Clean, Cf/C = 20%, Flap = 60°",drag,7,1,199892.9,199892.9,-8.25,4.09,False
+vol6,W1011-20 fp60,,"Clean, Cf/C = 20%, Flap = 60°",lift,109,3,100007.1,399963.3,-10.39,7.98,False
+vol6,W1011-20 fp65,,"Clean, Cf/C = 20%, Flap = 65°",lift,109,3,99968.8,399793.1,-10.25,7.99,False
+vol6,W1011-30 f0,,"Clean, Cf/C = 30%, Flap = 0°",drag,60,3,100108.2,399951.9,-8.41,12.2,True
+vol6,W1011-30 f0,,"Clean, Cf/C = 30%, Flap = 0°",lift,163,3,99952.5,400024.8,-10.35,18.02,True
+vol6,W1011-30 fp10,,"Clean, Cf/C = 30%, Flap = 10°",drag,57,3,100018.8,399888.4,-9.39,10.16,False
+vol6,W1011-30 fp10,,"Clean, Cf/C = 30%, Flap = 10°",lift,137,3,99983.3,399714.0,-10.49,13.89,False
+vol6,W1011-30 fp15,,"Clean, Cf/C = 30%, Flap = 15°",drag,37,2,200178.3,399283.5,-9.26,9.17,False
+vol6,W1011-30 fp15,,"Clean, Cf/C = 30%, Flap = 15°",lift,131,3,100051.1,399924.8,-10.3,11.89,False
+vol6,W1011-30 fp20,,"Clean, Cf/C = 30%, Flap = 20°",drag,54,3,100069.6,399558.3,-9.32,9.12,False
+vol6,W1011-30 fp20,,"Clean, Cf/C = 30%, Flap = 20°",lift,127,3,99998.5,400167.6,-10.34,10.97,False
+vol6,W1011-30 fp25,,"Clean, Cf/C = 30%, Flap = 25°",drag,34,2,200014.4,399632.2,-9.18,8.04,False
+vol6,W1011-30 fp25,,"Clean, Cf/C = 30%, Flap = 25°",lift,127,3,99951.4,400077.2,-10.32,11.84,False
+vol6,W1011-30 fp30,,"Clean, Cf/C = 30%, Flap = 30°",drag,31,2,100201.0,200077.9,-9.23,6.2,False
+vol6,W1011-30 fp30,,"Clean, Cf/C = 30%, Flap = 30°",lift,121,3,99984.9,399750.6,-10.27,10.01,False
+vol6,W1011-30 fp35,,"Clean, Cf/C = 30%, Flap = 35°",lift,115,3,99916.4,400013.9,-10.37,9.88,False
+vol6,W1011-30 fp40,,"Clean, Cf/C = 30%, Flap = 40°",drag,8,1,200978.3,200978.3,-8.22,6.08,False
+vol6,W1011-30 fp40,,"Clean, Cf/C = 30%, Flap = 40°",lift,109,3,99924.6,399747.3,-10.41,7.97,False
+vol6,W1011-30 fp45,,"Clean, Cf/C = 30%, Flap = 45°",lift,107,3,99963.0,399797.3,-10.33,7.94,False
+vol6,W1011-30 fp5,,"Clean, Cf/C = 30%, Flap = 5°",drag,39,2,199863.1,399050.6,-8.28,11.14,False
+vol6,W1011-30 fp5,,"Clean, Cf/C = 30%, Flap = 5°",lift,147,3,99986.5,399798.9,-10.35,13.97,False
+vol6,W1011-30 fp50,,"Clean, Cf/C = 30%, Flap = 50°",drag,7,1,200588.5,200588.5,-8.12,4.19,False
+vol6,W1011-30 fp50,,"Clean, Cf/C = 30%, Flap = 50°",lift,103,3,100034.6,399768.9,-10.27,7.05,False
+vol6,W1011-30 fp55,,"Clean, Cf/C = 30%, Flap = 55°",lift,99,3,100076.3,399741.2,-10.29,6.02,False
+vol6,W1011-30 fp60,,"Clean, Cf/C = 30%, Flap = 60°",drag,7,1,201397.0,201397.0,-8.15,4.06,False
+vol6,W1011-30 fp60,,"Clean, Cf/C = 30%, Flap = 60°",lift,97,3,100051.0,399808.1,-10.27,6.01,False
+vol6,W1011-30 fp65,,"Clean, Cf/C = 30%, Flap = 65°",lift,97,3,100044.3,400031.8,-10.17,5.99,False
+vol6,W1015-20 f0,,"Clean, Cf/C = 20%, Flap = 0°",drag,67,3,99896.6,399599.8,-8.33,14.24,True
+vol6,W1015-20 f0,,"Clean, Cf/C = 20%, Flap = 0°",lift,173,3,99988.1,399875.2,-10.38,19.84,True
+vol6,W1015-20 fp10,,"Clean, Cf/C = 20%, Flap = 10°",drag,67,3,99973.1,400017.1,-9.31,13.23,False
+vol6,W1015-20 fp10,,"Clean, Cf/C = 20%, Flap = 10°",lift,169,3,100060.5,399990.0,-10.41,17.94,False
+vol6,W1015-20 fp15,,"Clean, Cf/C = 20%, Flap = 15°",drag,44,2,199852.3,400406.9,-9.46,12.15,False
+vol6,W1015-20 fp15,,"Clean, Cf/C = 20%, Flap = 15°",lift,167,3,99973.4,399992.0,-10.38,17.97,False
+vol6,W1015-20 fp20,,"Clean, Cf/C = 20%, Flap = 20°",drag,60,3,99982.9,399533.6,-9.47,10.23,False
+vol6,W1015-20 fp20,,"Clean, Cf/C = 20%, Flap = 20°",lift,161,3,100063.0,399954.5,-10.34,16.96,False
+vol6,W1015-20 fp25,,"Clean, Cf/C = 20%, Flap = 25°",drag,39,2,199999.1,399974.8,-9.38,10.1,False
+vol6,W1015-20 fp25,,"Clean, Cf/C = 20%, Flap = 25°",lift,163,3,99987.8,400007.8,-10.41,17.89,False
+vol6,W1015-20 fp30,,"Clean, Cf/C = 20%, Flap = 30°",drag,51,3,99900.8,399654.9,-8.32,8.25,False
+vol6,W1015-20 fp30,,"Clean, Cf/C = 20%, Flap = 30°",lift,157,3,99588.7,398440.4,-10.45,15.93,False
+vol6,W1015-20 fp35,,"Clean, Cf/C = 20%, Flap = 35°",lift,155,3,100036.2,400056.8,-10.29,15.92,False
+vol6,W1015-20 fp40,,"Clean, Cf/C = 20%, Flap = 40°",drag,10,1,199781.6,199781.6,-8.15,10.16,False
+vol6,W1015-20 fp40,,"Clean, Cf/C = 20%, Flap = 40°",lift,157,3,100006.4,400014.0,-10.35,15.96,False
+vol6,W1015-20 fp45,,"Clean, Cf/C = 20%, Flap = 45°",lift,153,3,100033.7,399916.8,-10.31,15.93,False
+vol6,W1015-20 fp5,,"Clean, Cf/C = 20%, Flap = 5°",drag,46,2,200180.1,399462.5,-8.32,14.27,False
+vol6,W1015-20 fp5,,"Clean, Cf/C = 20%, Flap = 5°",lift,169,3,100028.8,400204.9,-10.39,17.92,False
+vol6,W1015-20 fp50,,"Clean, Cf/C = 20%, Flap = 50°",drag,10,1,199964.0,199964.0,-8.3,10.15,False
+vol6,W1015-20 fp50,,"Clean, Cf/C = 20%, Flap = 50°",lift,149,3,99972.7,400267.9,-10.3,14.97,False
+vol6,W1015-20 fp55,,"Clean, Cf/C = 20%, Flap = 55°",lift,149,3,99904.7,400093.7,-10.22,14.88,False
+vol6,W1015-20 fp60,,"Clean, Cf/C = 20%, Flap = 60°",drag,10,1,200134.8,200134.8,-8.24,10.22,False
+vol6,W1015-20 fp60,,"Clean, Cf/C = 20%, Flap = 60°",lift,143,3,100032.6,400265.9,-10.35,13.85,False
+vol6,W1015-20 fp65,,"Clean, Cf/C = 20%, Flap = 65°",lift,147,3,100026.9,399878.1,-10.31,13.94,False
+vol6,W1015-30 f0,,"Clean, Cf/C = 30%, Flap = 0°",drag,69,3,99952.2,399414.2,-8.36,15.27,True
+vol6,W1015-30 f0,,"Clean, Cf/C = 30%, Flap = 0°",lift,165,3,100074.6,400089.4,-10.31,18.09,True
+vol6,W1015-30 fp10,,"Clean, Cf/C = 30%, Flap = 10°",drag,66,3,100140.7,399777.0,-10.17,12.48,False
+vol6,W1015-30 fp10,,"Clean, Cf/C = 30%, Flap = 10°",lift,159,3,100002.0,400137.5,-10.42,16.92,False
+vol6,W1015-30 fp15,,"Clean, Cf/C = 30%, Flap = 15°",drag,43,2,200077.1,399734.7,-9.3,12.12,False
+vol6,W1015-30 fp15,,"Clean, Cf/C = 30%, Flap = 15°",lift,159,3,100045.8,400027.7,-10.42,16.85,False
+vol6,W1015-30 fp20,,"Clean, Cf/C = 30%, Flap = 20°",drag,61,3,100003.6,400348.9,-10.3,12.21,False
+vol6,W1015-30 fp20,,"Clean, Cf/C = 30%, Flap = 20°",lift,157,3,100015.9,400260.7,-10.35,16.02,False
+vol6,W1015-30 fp25,,"Clean, Cf/C = 30%, Flap = 25°",drag,41,2,199830.5,399569.9,-9.29,11.19,False
+vol6,W1015-30 fp25,,"Clean, Cf/C = 30%, Flap = 25°",lift,155,3,100102.9,400162.1,-10.41,15.99,False
+vol6,W1015-30 fp30,,"Clean, Cf/C = 30%, Flap = 30°",drag,34,2,100332.1,200105.5,-8.19,9.22,False
+vol6,W1015-30 fp30,,"Clean, Cf/C = 30%, Flap = 30°",lift,151,3,100001.2,399860.5,-10.35,15.98,False
+vol6,W1015-30 fp35,,"Clean, Cf/C = 30%, Flap = 35°",lift,149,3,100036.1,399656.0,-10.29,14.98,False
+vol6,W1015-30 fp40,,"Clean, Cf/C = 30%, Flap = 40°",drag,10,1,200311.3,200311.3,-8.2,10.18,False
+vol6,W1015-30 fp40,,"Clean, Cf/C = 30%, Flap = 40°",lift,145,3,100103.7,399792.6,-10.18,14.1,False
+vol6,W1015-30 fp45,,"Clean, Cf/C = 30%, Flap = 45°",lift,145,3,99961.2,399695.9,-10.39,14.14,False
+vol6,W1015-30 fp5,,"Clean, Cf/C = 30%, Flap = 5°",drag,40,2,199795.8,399160.4,-6.3,14.14,False
+vol6,W1015-30 fp5,,"Clean, Cf/C = 30%, Flap = 5°",lift,165,3,99956.2,400019.4,-10.4,18.92,False
+vol6,W1015-30 fp50,,"Clean, Cf/C = 30%, Flap = 50°",drag,9,1,200547.6,200547.6,-8.21,8.19,False
+vol6,W1015-30 fp50,,"Clean, Cf/C = 30%, Flap = 50°",lift,141,3,100001.4,400073.8,-10.27,13.95,False
+vol6,W1015-30 fp55,,"Clean, Cf/C = 30%, Flap = 55°",lift,141,3,100084.2,400027.1,-10.21,13.9,False
+vol6,W1015-30 fp60,,"Clean, Cf/C = 30%, Flap = 60°",drag,9,1,201379.8,201379.8,-8.15,8.19,False
+vol6,W1015-30 fp60,,"Clean, Cf/C = 30%, Flap = 60°",lift,139,3,99918.8,400006.4,-10.22,13.95,False
+vol6,W1015-30 fp65,,"Clean, Cf/C = 30%, Flap = 65°",lift,139,3,100040.5,399963.0,-10.2,12.84,False

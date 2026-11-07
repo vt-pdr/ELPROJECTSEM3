@@ -1,0 +1,18 @@
+setting,value,ref,reason,source
+"camber ceiling, all families",9%,R1,plates report 1-9%; NACA 4-digit range 0-0.09,[Planform] [DeepONet]
+"thickness ceiling, airfoil-like families",25%,R2,thickest shapes with published low-Re data (among sources read) are 25% ellipses; XFOIL fails on excess thickness,[InTech] [XFOILman]
+thickness floor,0.5%,R3,equals the thinnest plate,this script
+"symmetric share, Joukowski",9.7%,R4,"measured on 1321 UIUC training airfoils, |camber| < 0.5%",UIUC data
+"flat share, plates",50%,R4,tunnel has one flat and one cambered slab,project choice
+plate thickness,0.5%-4.5%,R5,"published plates 0.25-4.3%, top rounded to 4.5%",[Planform] [Selig15]
+plate nose / tail,5:1 / 10:1,R5,Selig plate geometry; tail made a sharp wedge; thickness measured vertically,[Selig15]
+ellipse thickness,5%-25%,R6,published ellipse studies 5-25%,[InTech]
+Joukowski thickness / camber,5%-20% / <= 9%,R7,NO PUBLISHED RANGE; chosen to cover ordinary airfoil thickness,chosen
+CST coefficients per surface,8,R8,same as NeuralFoil,[NeuralFoil]
+CST sampling,normal fitted to UIUC train,R8,1224 of 1321 training fits within 2% of own thickness (chosen threshold),[NeuralFoil]
+CST thickness scatter,lognormal sigma 0.15,R8,same as NeuralFoil,[NeuralFoil]
+G2Aero filter / selection,"<= 25% thick, <= 9% camber; half farthest from UIUC, half random",R9,same ceilings; selection rule is a design choice,chosen
+UIUC held-out share,20% (341 airfoils),R10,excluded from CST statistics and G2Aero reference; saved for testing,this script
+near-copy cut-off to held-out UIUC,rms < 0.001,R13,removed: {'g2aero': 181}; G2Aero sensitivity 3/29/43/86 of 2000 below 0.0002/0.0005/0.001/0.002,chosen
+points per surface,200,R11,14 points in the nose of a 0.5% plate (100 gave 8),this script
+trailing-edge gap,0.000%,R12,0 = sharp; set from the real foils with --te-gap,this script

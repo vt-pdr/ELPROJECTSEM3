@@ -1,0 +1,256 @@
+volume,airfoil,tag,is_clean
+vol1,A18,,True
+vol1,BE50,,True
+vol1,CH 10-48-13,,False
+vol1,E374,B,True
+vol1,E387,A,True
+vol1,FX 63-137,B,True
+vol1,FX 74-CL5-140 MOD,,True
+vol1,GEMINI,,True
+vol1,GM15,,True
+vol1,GM15,,False
+vol1,K3311,,True
+vol1,M06-13-128,B,True
+vol1,MA409,,True
+vol1,MH45,,True
+vol1,NACA 6409,,True
+vol1,NACA 64A010,,True
+vol1,R140,A,True
+vol1,RG15,B,True
+vol1,S1210,,True
+vol1,S1223,,True
+vol1,S1223,,False
+vol1,S6062,,True
+vol1,S7012,B,True
+vol1,S7055,,True
+vol1,S822,,True
+vol1,S823,,True
+vol1,SD6060,,True
+vol1,SD7003,,True
+vol1,SD7032,D,True
+vol1,SD7032,E,True
+vol1,SD7037,A,True
+vol1,SD7037,B,True
+vol1,SD8000,,True
+vol1,SD8020,,True
+vol1,SD8020,,False
+vol1,WASP,,True
+vol1,J5012,,True
+vol1,MB253515,,True
+vol1,NACA 0009,,True
+vol2,SD7037,B,True
+vol2,SD7037,B,False
+vol2,SD7037,C,True
+vol2,SD7037,C,False
+vol2,S7075,A,False
+vol2,S7075,B,False
+vol2,CR-001,,True
+vol2,Davis 3R,,False
+vol2,DU 86-084/18,,True
+vol2,E374,B,True
+vol2,E423,,True
+vol2,LD-79,,True
+vol2,M06-13-128,B,False
+vol2,M6,65%,True
+vol2,M6,85%,True
+vol2,MA409,,False
+vol2,MH32,,True
+vol2,NACA 2414,,True
+vol2,NACA 2415,,True
+vol2,RG15,C,False
+vol2,S4083,A,True
+vol2,S4083,B,True
+vol2,S5010,,True
+vol2,S7012,B,True
+vol2,S7012,B,False
+vol2,S7055,,False
+vol2,S8025,,True
+vol2,S822,,False
+vol2,S823,,False
+vol2,S1223,,True
+vol2,S1223,,False
+vol2,S1223 RTL,,True
+vol2,S822,,True
+vol3,SD7037,E,False
+vol3,SD7037,E,True
+vol3,A18,,False
+vol3,Avistar,,True
+vol3,BW-3,,True
+vol3,BW-3,,False
+vol3,Clark-Y,B,True
+vol3,Clark-Y,B,False
+vol3,DH4009,,True
+vol3,E231,,True
+vol3,E374,B,True
+vol3,E387,C,True
+vol3,E387,D,True
+vol3,E472,,True
+vol3,ESA,,True
+vol3,Falcon 56 Mk III,,True
+vol3,Goe 417a,,True
+vol3,LRN1007,B,True
+vol3,PT-40,A,True
+vol3,PT-40,B,False
+vol3,RG14,,True
+vol3,RG15,C,False
+vol3,S6063,,True
+vol3,S7012,B,False
+vol3,S7075,A,False
+vol3,S7075,B,False
+vol3,S8036,,True
+vol3,S8037,,True
+vol3,S8052,,True
+vol3,SA7035,,True
+vol3,SA7036,A,True
+vol3,SA7036,B,True
+vol3,SA7038,,True
+vol3,SD7032,D,False
+vol3,SD7037,B,False
+vol3,SD7037,D,True
+vol3,SD7037,D,False
+vol3,SD7062,B,True
+vol3,SD7062,B,False
+vol3,SD7080,,True
+vol3,SG6040,,True
+vol3,SG6040,,False
+vol3,SG6041,,True
+vol3,SG6041,,False
+vol3,SG6042,,True
+vol3,SG6042,,False
+vol3,SG6043,,True
+vol3,SG6043,,False
+vol3,Trainer 60,,True
+vol3,CG Ultimate,,True
+vol3,Ultra-Sport 1000,,True
+vol3,USNPS-4,,True
+vol4,E387,E,True
+vol4,E387,E,False
+vol4,FX 63-137,C,True
+vol4,FX 63-137,C,False
+vol4,S822,B,True
+vol4,S822,B,False
+vol4,S834,,True
+vol4,S834,,False
+vol4,SD2030,B,True
+vol4,SD2030,B,False
+vol4,SH3055,,True
+vol4,SH3055,,False
+vol5,AG12,,True
+vol5,AG16,,True
+vol5,AG24,,True
+vol5,AG35-r,,True
+vol5,AG40d-02r fn10,,False
+vol5,AG40d-02r fn15,,False
+vol5,AG40d-02r fn2,,False
+vol5,AG40d-02r fn5,,False
+vol5,AG40d-02r fp0,,True
+vol5,AG40d-02r fp10,,False
+vol5,AG40d-02r fp15,,False
+vol5,AG40d-02r fp20,,False
+vol5,AG40d-02r fp2,,False
+vol5,AG40d-02r fp30,,False
+vol5,AG40d-02r fp4,,False
+vol5,AG40d-02r fp5,,False
+vol5,AG455ct-02r fn10.4,,False
+vol5,AG455ct-02r fn15.4,,False
+vol5,AG455ct-02r fn2.4,,False
+vol5,AG455ct-02r fn5.4,,False
+vol5,AG455ct-02r fn0.4,,False
+vol5,AG455ct-02r fp9.6,,False
+vol5,AG455ct-02r fp14.6,,False
+vol5,AG455ct-02r fp1.6,,False
+vol5,AG455ct-02r fp3.6,,False
+vol5,AG455ct-02r fp4.6,,False
+vol5,CAL1215j,,True
+vol5,CAL2263m,,True
+vol5,CAL4014l,,True
+vol5,E387,E,True
+vol5,Flat Plate,,False
+vol5,MA409,,True
+vol5,NACA 43012A,,True
+vol5,S1223,,False
+vol5,S1223,,True
+vol5,S8064,,True
+vol5,S9000 fp0,,True
+vol5,S9000 fp2.5,,False
+vol5,S9000 fp5,,False
+vol6,AG40d-02r,,True
+vol6,AG40d-02r fn10,,False
+vol6,AG40d-02r fn15,,False
+vol6,AG40d-02r fn20,,False
+vol6,AG40d-02r fn5,,False
+vol6,AG40d-02r fp10,,False
+vol6,AG40d-02r fp15,,False
+vol6,AG40d-02r fp20,,False
+vol6,AG40d-02r fp25,,False
+vol6,AG40d-02r fp30,,False
+vol6,AG40d-02r fp40,,False
+vol6,AG40d-02r fp5,,False
+vol6,AG455ct-02r fn0.4,,False
+vol6,AG455ct-02r fn10.4,,False
+vol6,AG455ct-02r fn15.4,,False
+vol6,AG455ct-02r fn20.4,,False
+vol6,AG455ct-02r fn5.4,,False
+vol6,AG455ct-02r fp9.6,,False
+vol6,AG455ct-02r fp14.6,,False
+vol6,AG455ct-02r fp19.6,,False
+vol6,AG455ct-02r fp24.6,,False
+vol6,AG455ct-02r fp29.6,,False
+vol6,AG455ct-02r fp39.6,,False
+vol6,AG455ct-02r fp4.6,,False
+vol6,W1011-20 f0,,True
+vol6,W1011-20 fp10,,False
+vol6,W1011-20 fp15,,False
+vol6,W1011-20 fp20,,False
+vol6,W1011-20 fp25,,False
+vol6,W1011-20 fp30,,False
+vol6,W1011-20 fp35,,False
+vol6,W1011-20 fp40,,False
+vol6,W1011-20 fp45,,False
+vol6,W1011-20 fp50,,False
+vol6,W1011-20 fp55,,False
+vol6,W1011-20 fp5,,False
+vol6,W1011-20 fp60,,False
+vol6,W1011-20 fp65,,False
+vol6,W1011-30 f0,,True
+vol6,W1011-30 fp10,,False
+vol6,W1011-30 fp15,,False
+vol6,W1011-30 fp20,,False
+vol6,W1011-30 fp25,,False
+vol6,W1011-30 fp30,,False
+vol6,W1011-30 fp35,,False
+vol6,W1011-30 fp40,,False
+vol6,W1011-30 fp45,,False
+vol6,W1011-30 fp50,,False
+vol6,W1011-30 fp55,,False
+vol6,W1011-30 fp5,,False
+vol6,W1011-30 fp60,,False
+vol6,W1011-30 fp65,,False
+vol6,W1015-20 f0,,True
+vol6,W1015-20 fp10,,False
+vol6,W1015-20 fp15,,False
+vol6,W1015-20 fp20,,False
+vol6,W1015-20 fp25,,False
+vol6,W1015-20 fp30,,False
+vol6,W1015-20 fp35,,False
+vol6,W1015-20 fp40,,False
+vol6,W1015-20 fp45,,False
+vol6,W1015-20 fp50,,False
+vol6,W1015-20 fp55,,False
+vol6,W1015-20 fp5,,False
+vol6,W1015-20 fp60,,False
+vol6,W1015-20 fp65,,False
+vol6,W1015-30 f0,,True
+vol6,W1015-30 fp10,,False
+vol6,W1015-30 fp15,,False
+vol6,W1015-30 fp20,,False
+vol6,W1015-30 fp25,,False
+vol6,W1015-30 fp30,,False
+vol6,W1015-30 fp35,,False
+vol6,W1015-30 fp40,,False
+vol6,W1015-30 fp45,,False
+vol6,W1015-30 fp50,,False
+vol6,W1015-30 fp55,,False
+vol6,W1015-30 fp5,,False
+vol6,W1015-30 fp60,,False
+vol6,W1015-30 fp65,,False

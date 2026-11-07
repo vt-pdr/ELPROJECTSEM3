@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/aspire_repo/
+data/g2aero/
+data/airfoils_gen/
+data/airfoils_gen_old_29oct/
+data/airfoils_new/
+data/xfoil_out/*.npz
+data/lsat/*.zip

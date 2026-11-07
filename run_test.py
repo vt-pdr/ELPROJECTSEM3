@@ -110,7 +110,7 @@ def main():
     bad = df[df.converged == 0]
     for r in bad.head(10).itertuples():
         print(f"  {r.name} Re={r.re:g}: {r.note}")
-    full_cases = 5600 * len(a.re)
+    full_cases = n_files * len(a.re)
     print(f"\nTest took {fmt_time(wall)} for {len(jobs)} cases ({wall / len(jobs):.1f} s per case, all workers together).")
     print(f"ROUGH estimate for the full run of {full_cases} cases: {fmt_time(wall / len(jobs) * full_cases)} "
           f"(the test shapes are the extreme ones, so treat this as a guess).")

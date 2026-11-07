@@ -9,10 +9,6 @@ DEST = Path("data/airfoils_uiuc")
 
 
 def main():
-    DEST.mkdir(parents=True, exist_ok=True)
-    for old in DEST.glob("*.dat"):  # clear stale files from earlier runs
-        old.unlink()
-
     try:
         with urllib.request.urlopen(URL, timeout=60) as r:
             zf = zipfile.ZipFile(io.BytesIO(r.read()))
@@ -20,6 +16,12 @@ def main():
         raise SystemExit(f"Download failed: {e}")
 
     entries = [n for n in zf.namelist() if n.lower().endswith(".dat")]
+    if not entries:
+        raise SystemExit("Download worked but the zip has no .dat files; old files left untouched")
+
+    DEST.mkdir(parents=True, exist_ok=True)
+    for old in DEST.glob("*.dat"):  # clear stale files only after a good download
+        old.unlink()
     for name in entries:
         (DEST / Path(name).name).write_bytes(zf.read(name))
 

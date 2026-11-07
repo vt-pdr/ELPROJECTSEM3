@@ -132,7 +132,7 @@ NPTS = 200
 #     trailing edge" and cannot satisfy its trailing-edge condition, so almost nothing converged (run_test.py: 0-5% of
 #     the 71 angles; XFOIL stopped with boundary-layer failures and CD = NaN). Opening the tail by 0.4% of chord gave
 #     45-56 of 71 angles on 5%, 13% and 25% ellipses (diagnosis). 0.3% is the median trailing-edge gap of the UIUC
-#     airfoils that have one (552 of 1,657 files; quartiles 0.2-0.5%). PROVISIONAL: to be confirmed by the gap test
+#     airfoils with a gap above 0.05% of chord (about 550 of 1,665 files; quartiles 0.2-0.5%; re-measured 07-11). PROVISIONAL: to be confirmed by the gap test
 #     at 0.2 / 0.3 / 0.5%, and replaced by the measured thickness of the tunnel foils if that becomes available.
 #     Plates, Joukowski and CST keep --te-gap (default 0): a gap helped some of them and hurt others.
 ELLIPSE_TE_GAP = 0.003
